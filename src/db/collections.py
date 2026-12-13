@@ -1,0 +1,4 @@
+SCHEMES_COLLECTION = "schemes"
+PAYMENTS_COLLECTION = "payments"
+NOTIFICATION_SETTINGS_COLLECTION = "notification_settings"
+DETECTED_TRANSACTIONS_COLLECTION = "detected_transactions"
