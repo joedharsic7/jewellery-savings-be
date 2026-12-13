@@ -83,6 +83,10 @@ Interactive OpenAPI documentation is available locally at:
 - `GET /api/notifications/settings` — Retrieve reminder & auto-detection preferences.
 - `PUT /api/notifications/settings` — Update reminder time, thresholds, and allowed packages.
 
+### Gold Rates (Dharun Bullion API)
+- `GET /api/gold-rates` — Latest IBJA gold rates (`24K`/`999`, `23.9K`/`995`, `22K`/`916`, `18K`/`750`, `14K`/`585`) with optional `purity`, `karat`, and `refresh` query parameters.
+- `GET /api/gold-rates/history` — Historical gold rates with `purity` (`999`, `995`, `916`, `750`, `585`), `days` (`1-3650`), and `refresh` query parameters.
+
 ---
 
 ## Running Tests

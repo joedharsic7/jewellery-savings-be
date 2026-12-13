@@ -30,3 +30,11 @@ API_KEY: str = os.getenv("API_KEY", "")
 SCHEDULER_ENABLED: bool = _get_bool("SCHEDULER_ENABLED", True)
 STATUS_CHECK_HOUR: int = int(os.getenv("STATUS_CHECK_HOUR", "0"))
 STATUS_CHECK_MINUTE: int = int(os.getenv("STATUS_CHECK_MINUTE", "5"))
+
+BULLION_API_BASE_URL: str = os.getenv(
+    "BULLION_API_BASE_URL", "https://api.dharun.dev/v1/bullion"
+).rstrip("/")
+BULLION_API_TIMEOUT_SECONDS: float = float(
+    os.getenv("BULLION_API_TIMEOUT_SECONDS", "10.0")
+)
+BULLION_CACHE_TTL_SECONDS: int = int(os.getenv("BULLION_CACHE_TTL_SECONDS", "300"))

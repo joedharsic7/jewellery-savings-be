@@ -7,7 +7,13 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from motor.motor_asyncio import AsyncIOMotorDatabase
 
-from src.api.v1 import health_router, notifications_router, payments_router, schemes_router
+from src.api.v1 import (
+    gold_rates_router,
+    health_router,
+    notifications_router,
+    payments_router,
+    schemes_router,
+)
 from src import settings
 from src.core.logging import setup_logging
 from src.db.mongodb import db_manager
@@ -76,6 +82,7 @@ def create_app(
         )
 
     app.include_router(health_router)
+    app.include_router(gold_rates_router)
     app.include_router(schemes_router)
     app.include_router(payments_router)
     app.include_router(notifications_router)
